@@ -1,5 +1,10 @@
 <html>
   <head>
+     <style>
+           h1{
+          color: red;
+}
+    </style>
      <meta charset="utf-8">
      <title>Welcome to the simulador_aeroporto wiki!</title>
   </head>
